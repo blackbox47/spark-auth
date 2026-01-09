@@ -1,0 +1,15 @@
+### Health Check
+GET http://localhost:3000/health
+
+### Root Endpoint
+GET http://localhost:3000/
+
+### Register User
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+  "email": "john@example.com",
+  "password": "SecurePass123!",
+  "role": "STAFF"
+}
